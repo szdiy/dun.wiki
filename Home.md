@@ -15,6 +15,8 @@ Automated Reading of High Volume Water Meters by Jessica Ulyate
 
 ## 相关项目
 
+https://olammi.iki.fi/sw/dialEye/
+
 https://github.com/skaringa/water-counter
 
 https://forum.mysensors.org/topic/1647/water-meter-grey-scale-sensor
