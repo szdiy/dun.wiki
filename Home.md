@@ -1,5 +1,9 @@
 Welcome to the dun wiki!
 
+## 方案
+
+* 红外传感器数脉冲，需要看表的结构。
+* OCR
 
 ## OCR
 
@@ -8,3 +12,7 @@ https://en.wikipedia.org/wiki/Tesseract_(software)
 ## 相关论文
 
 Automated Reading of High Volume Water Meters by Jessica Ulyate
+
+## 相关项目
+
+https://github.com/skaringa/water-counter
