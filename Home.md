@@ -1,5 +1,11 @@
 Welcome to the dun wiki!
 
+## 无线通讯
+
+* Zigbee
+* Lora
+* 别的 ISM 频段
+
 ## 方案
 
 * 红外传感器数脉冲，需要看表的结构。
