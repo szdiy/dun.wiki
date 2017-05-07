@@ -11,7 +11,7 @@ https://en.wikipedia.org/wiki/Tesseract_(software)
 
 ## 相关论文
 
-Automated Reading of High Volume Water Meters by Jessica Ulyate
+[ Automated reading of high volume water meters by Jessica Ulyate](http://scholar.sun.ac.za/handle/10019.1/6673)
 
 ## 相关项目
 
